@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane fx:id="rootPane" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.minakova_lr.HelloController">
+
+    <padding><Insets bottom="10" left="10" right="10" top="10" /></padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.topAnchor="10">
+        <Label text="Режим кисти:" />
+        <ToggleButton fx:id="brushToggle" onMousePressed="#onMousePressedBrush" selected="true" text="ВКЛ." />
+        <Label text="Фигура:" />
+        <ComboBox fx:id="shapeComboBox" prefWidth="120" />
+        <Label text="Цвет:" />
+        <ColorPicker fx:id="colorPicker" />
+        <Label text="Размер:" />
+        <Slider fx:id="sizeSlider" max="100" min="5" prefWidth="140" showTickLabels="true" showTickMarks="true" value="20" />
+        <Button fx:id="clearButton" onAction="#handleClear" text="Очистить" />
+        <Button fx:id="eraserButton" onAction="#handleEraser" text="Ластик" />
+        <Button fx:id="saveButton" onAction="#handleSave" text="Сохранить" />
+        <Button fx:id="openButton" onAction="#handleOpen" text="Открыть" />
+
+    </HBox>
+
+
+    <Canvas fx:id="mainCanvas" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="70.0" />
+
+    <!-- Координаты в левом нижнем углу -->
+    <Label fx:id="coordsLabel" text="X=0 Y=0" AnchorPane.bottomAnchor="5.0" AnchorPane.leftAnchor="10.0" />
+</AnchorPane>

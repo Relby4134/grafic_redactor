@@ -5,7 +5,7 @@
 
 - Технологический стек: Java 17, JavaFX 17, Maven. Приложение является standalone desktop-приложением.
 - Статус: Alpha
-- Ссылка на продукт или демо-экземпляр: [GitHub репозиторий]((https://github.com/mdobrynina/silver-couscous.git))
+- Ссылка на продукт или демо-экземпляр: [GitHub репозиторий](https://github.com/Relby4134/grafic_redactor.git)
 - Особенности: Поддержка динамического рисования с инструментами кисть и ластик, выбор формы, цвета и размера, удобная перерисовка Canvas без потери уже нарисованных фигур.
 
 
@@ -29,7 +29,7 @@
 
 1. Склонируйте репозиторий:
 
-git clone [git@github.com:mdobrynina/silver-couscous.git](https://github.com/mdobrynina/silver-couscous.git)
+git clone [git@github.com/Relby4134/grafic_redactor.git](https://github.com/Relby4134/grafic_redactor.git)
 
 2. Перейти в папку проекта
 После клонирования на компьютере появится папка silver-couscous. Перейдите в неё:  
